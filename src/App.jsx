@@ -17,11 +17,6 @@ export default function App() {
       <p className="device">
         Detected device: <strong>{detected}</strong>
       </p>
-
-      {/* Carrying ?view=mobile tells the mobile app to keep you there. */}
-      <a className="switch" href={`${COUNTERPART_URL}?view=mobile`}>
-        Go to the mobile version →
-      </a>
     </main>
   );
 }
